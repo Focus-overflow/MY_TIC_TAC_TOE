@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MY_TRIS/MY_TRIS.vcxproj" Id="2c68564c-bbe4-4dba-997b-71c7329bd8c0" />
+</Solution>
